@@ -1,5 +1,5 @@
 ---
-title: "Ausfalltermine"
+title: "Termine"
 weight: 30
 header_menu: true
 ---

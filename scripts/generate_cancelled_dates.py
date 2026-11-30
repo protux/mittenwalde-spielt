@@ -124,7 +124,7 @@ def collect_effective_cancelled_dates(calendar: Calendar) -> list[date]:
 
 def _render_markdown_list(entries: list[CancelledDateEntry]) -> str:
     if not entries:
-        return "Aktuell sind keine Ausfalltermine geplant! 🥳\n"
+        return "Aktuell sind keine Ausfälle geplant! 🥳\n"
 
     lines: list[str] = []
     for entry in entries:

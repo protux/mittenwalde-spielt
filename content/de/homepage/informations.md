@@ -17,6 +17,6 @@ header_menu: true
 **Kostet das was?** Für Mitglieder des Heimatvereins kostet das nichts. Alle anderen werden gebeten einen kleinen Beitrag in selbstgewählter Höhe pro Termin in die Spendendose des Heimatvereins zur Deckung der Raumkosten zu werfen.  
 **Wie bleibe ich auf dem Laufenden?** Es gibt im Wesentlichen 4 Wege:  
 1. Diese Website ist der Quell der Wahrheit, schau hier gerne rein.
-2. Abonniere den Kalender unter [Ausfalltermine](#ausfalltermine).
+2. Abonniere den Kalender unter [Termine](#termine).
 3. Tritt der Community auf [Gemeinsam Erleben](https://community.gemeinsamerleben.com/community/spiele/groups/1taeUfxt3n8) bei.
 4. Wir haben auch eine WhatsApp-Gruppe. Wenn du vor Ort bist, liegt ein QR Code aus, über den du beitreten kannst.
