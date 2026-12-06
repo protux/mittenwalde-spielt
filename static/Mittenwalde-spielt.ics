@@ -70,10 +70,11 @@ DESCRIPTION:In den Räumlichkeiten des Heimatvereins Ragow.\n\nAlle aktuell
  en Informationen und kurzfristigen Ankündigungen zum Nachlesen und Teilen
   findest du unter https://mittenwalde-spielt.de/\n\nWir freuen uns auf dic
  h!
-DTSTAMP:20261124T170006Z
+DTSTAMP:20261205T231224Z
+EXDATE;TZID=Europe/Berlin:20261210T180000
 EXDATE;TZID=Europe/Berlin:20261224T180000
 EXDATE;TZID=Europe/Berlin:20261231T180000
-LAST-MODIFIED:20261124T170006Z
+LAST-MODIFIED:20261205T231224Z
 LOCATION:Küstergasse 1\nRagow\, Mittenwalde\, Deutschland
 RRULE:FREQ=WEEKLY
 SEQUENCE:1
