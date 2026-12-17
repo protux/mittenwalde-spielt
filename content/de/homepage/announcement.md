@@ -1,7 +1,7 @@
 ---
 title: "Announcement"
-draft: true
+draft: false
 announcement: true
 detailed_page_homepage_content: false
 ---
-Neuer Raum und neuer Tag! Ab dem 04.06. treffen wir uns donnerstags in Ragow.
+Ausweichtermine: da der 24. und 31.12. ausfallen treffen wir uns am *21.12. 17 Uhr* und am *29.12. 16 Uhr*. 
